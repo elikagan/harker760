@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000012/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000012/robin_harker_painting_oil_on_canvas_1.jpg</image:loc>
+      <image:title>Robin Harker Painting oil on canvas</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000011/</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
