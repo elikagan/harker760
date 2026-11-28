@@ -10,10 +10,10 @@
     "condition": "",
     "dealerCode": "65CH",
     "postedBy": "",
-    "isNew": true,
+    "isNew": false,
     "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
+    "isSold": true,
+    "inCarousel": false,
     "images": [
       "images/products/000008/robin_harker_framed_abstract_painting_1.jpg"
     ],
