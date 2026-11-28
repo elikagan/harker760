@@ -1,5 +1,27 @@
 [
   {
+    "id": "000013",
+    "title": "Robin Harker painting",
+    "description": "4’ x 4’ color field painting oil on canvas",
+    "price": 0,
+    "size": "4’ x 4’",
+    "category": "wall-art",
+    "maker": "Robin Harker",
+    "condition": "",
+    "dealerCode": "75CH",
+    "postedBy": "",
+    "isNew": true,
+    "isHold": false,
+    "isSold": false,
+    "inCarousel": true,
+    "images": [
+      "images/products/000013/robin_harker_painting_1.jpg"
+    ],
+    "heroImage": "images/products/000013/robin_harker_painting_1.jpg",
+    "order": 0,
+    "createdAt": "2026-11-28T22:29:03.674Z"
+  },
+  {
     "id": "000012",
     "title": "Robin Harker Painting oil on canvas",
     "description": "Contemporary abstract colorfield painting on canvas with a wood frame.",
@@ -18,7 +40,7 @@
       "images/products/000012/robin_harker_painting_oil_on_canvas_1.jpg"
     ],
     "heroImage": "images/products/000012/robin_harker_painting_oil_on_canvas_1.jpg",
-    "order": 0,
+    "order": 1,
     "createdAt": "2026-11-28T22:24:10.914Z"
   },
   {
@@ -40,7 +62,7 @@
       "images/products/000011/robin_harker_painting_oil_on_canvas_1.jpg"
     ],
     "heroImage": "images/products/000011/robin_harker_painting_oil_on_canvas_1.jpg",
-    "order": 1,
+    "order": 2,
     "createdAt": "2026-11-28T21:21:46.424Z"
   },
   {
@@ -62,7 +84,7 @@
       "images/products/000008/robin_harker_framed_abstract_painting_1.jpg"
     ],
     "heroImage": "images/products/000008/robin_harker_framed_abstract_painting_1.jpg",
-    "order": 2,
+    "order": 3,
     "createdAt": "2026-04-07T21:59:48.309Z"
   },
   {
@@ -85,7 +107,7 @@
       "images/products/000010/cylinder_pot_w_spout_2.jpg"
     ],
     "heroImage": "images/products/000010/cylinder_pot_w_spout_1.jpg",
-    "order": 2,
+    "order": 3,
     "createdAt": "2026-04-08T18:59:52.555Z"
   },
   {
@@ -108,7 +130,7 @@
       "images/products/000007/wood_box_2.jpg"
     ],
     "heroImage": "images/products/000007/wood_box_1.jpg",
-    "order": 3,
+    "order": 4,
     "createdAt": "2026-04-07T21:29:38.258Z"
   },
   {
@@ -130,7 +152,7 @@
       "images/products/000009/terracotta_hanging_lantern_1.jpg"
     ],
     "heroImage": "images/products/000009/terracotta_hanging_lantern_1.jpg",
-    "order": 3,
+    "order": 4,
     "createdAt": "2026-04-08T18:55:43.597Z"
   },
   {
@@ -153,7 +175,7 @@
       "images/products/000006/brutalist_ceramic_sleeve_2.jpg"
     ],
     "heroImage": "images/products/000006/brutalist_ceramic_sleeve_1.jpg",
-    "order": 4,
+    "order": 5,
     "createdAt": "2026-04-07T21:20:35.430Z"
   },
   {
@@ -175,7 +197,7 @@
       "images/products/000005/ipe_wood_bowl_1.jpg"
     ],
     "heroImage": "images/products/000005/ipe_wood_bowl_1.jpg",
-    "order": 5,
+    "order": 6,
     "createdAt": "2026-04-07T21:15:47.892Z"
   },
   {
@@ -198,7 +220,7 @@
       "images/products/000004/small_primitive_studio_bowl_2.jpg"
     ],
     "heroImage": "images/products/000004/small_primitive_studio_bowl_1.jpg",
-    "order": 6,
+    "order": 7,
     "createdAt": "2026-04-07T19:06:29.852Z"
   },
   {
@@ -223,7 +245,7 @@
       "images/products/000003/brown_lid_ceramic_4.jpg"
     ],
     "heroImage": "images/products/000003/brown_lid_ceramic_1.jpg",
-    "order": 7,
+    "order": 8,
     "createdAt": "2026-04-07T18:46:57.635Z"
   },
   {
@@ -248,7 +270,7 @@
       "images/products/000002/studio_ceramic_4.jpg"
     ],
     "heroImage": "images/products/000002/studio_ceramic_1.jpg",
-    "order": 8,
+    "order": 9,
     "createdAt": "2026-04-05T00:01:02.103Z"
   },
   {
@@ -272,7 +294,7 @@
       "images/products/000001/deep_green_cylinder_vase_2.jpg"
     ],
     "heroImage": "images/products/000001/deep_green_cylinder_vase_3.jpg",
-    "order": 9,
+    "order": 10,
     "createdAt": "2026-04-04T23:45:57.285Z"
   }
 ]
