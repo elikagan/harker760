@@ -22,6 +22,29 @@
     "createdAt": "2026-04-07T21:59:48.309Z"
   },
   {
+    "id": "000010",
+    "title": "Cylinder Pot W/Spout",
+    "description": "Stoneware ceramic vase with organic shape and white drip glaze over natural clay.",
+    "price": 1,
+    "size": "4\" H",
+    "category": "ceramic",
+    "maker": "",
+    "condition": "",
+    "dealerCode": "65CH",
+    "postedBy": "",
+    "isNew": false,
+    "isHold": false,
+    "isSold": true,
+    "inCarousel": true,
+    "images": [
+      "images/products/000010/cylinder_pot_w_spout_1.jpg",
+      "images/products/000010/cylinder_pot_w_spout_2.jpg"
+    ],
+    "heroImage": "images/products/000010/cylinder_pot_w_spout_1.jpg",
+    "order": 0,
+    "createdAt": "2026-04-08T18:59:52.555Z"
+  },
+  {
     "id": "000007",
     "title": "Wood Box",
     "description": "Jewelry box with drawers",
@@ -43,6 +66,28 @@
     "heroImage": "images/products/000007/wood_box_1.jpg",
     "order": 1,
     "createdAt": "2026-04-07T21:29:38.258Z"
+  },
+  {
+    "id": "000009",
+    "title": "Terracotta Hanging Lantern",
+    "description": "Unglazed terracotta hanging lantern with a perforated teardrop shape.",
+    "price": 120,
+    "size": "",
+    "category": "ceramic",
+    "maker": "",
+    "condition": "Good",
+    "dealerCode": "65CH",
+    "postedBy": "",
+    "isNew": false,
+    "isHold": false,
+    "isSold": true,
+    "inCarousel": false,
+    "images": [
+      "images/products/000009/terracotta_hanging_lantern_1.jpg"
+    ],
+    "heroImage": "images/products/000009/terracotta_hanging_lantern_1.jpg",
+    "order": 1,
+    "createdAt": "2026-04-08T18:55:43.597Z"
   },
   {
     "id": "000006",
@@ -78,10 +123,10 @@
     "condition": "",
     "dealerCode": "65CH",
     "postedBy": "",
-    "isNew": true,
+    "isNew": false,
     "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
+    "isSold": true,
+    "inCarousel": false,
     "images": [
       "images/products/000005/ipe_wood_bowl_1.jpg"
     ],
@@ -185,50 +230,5 @@
     "heroImage": "images/products/000001/deep_green_cylinder_vase_3.jpg",
     "order": 7,
     "createdAt": "2026-04-04T23:45:57.285Z"
-  },
-  {
-    "id": "000010",
-    "title": "Cylinder Pot W/Spout",
-    "description": "Stoneware ceramic vase with organic shape and white drip glaze over natural clay.",
-    "price": 1,
-    "size": "4\" H",
-    "category": "ceramic",
-    "maker": "",
-    "condition": "",
-    "dealerCode": "65CH",
-    "postedBy": "",
-    "isNew": false,
-    "isHold": false,
-    "isSold": true,
-    "inCarousel": true,
-    "images": [
-      "images/products/000010/cylinder_pot_w_spout_1.jpg",
-      "images/products/000010/cylinder_pot_w_spout_2.jpg"
-    ],
-    "heroImage": "images/products/000010/cylinder_pot_w_spout_1.jpg",
-    "order": 0,
-    "createdAt": "2026-04-08T18:59:52.555Z"
-  },
-  {
-    "id": "000009",
-    "title": "Terracotta Hanging Lantern",
-    "description": "Unglazed terracotta hanging lantern with a perforated teardrop shape.",
-    "price": 120,
-    "size": "",
-    "category": "ceramic",
-    "maker": "",
-    "condition": "Good",
-    "dealerCode": "65CH",
-    "postedBy": "",
-    "isNew": false,
-    "isHold": false,
-    "isSold": true,
-    "inCarousel": false,
-    "images": [
-      "images/products/000009/terracotta_hanging_lantern_1.jpg"
-    ],
-    "heroImage": "images/products/000009/terracotta_hanging_lantern_1.jpg",
-    "order": 1,
-    "createdAt": "2026-04-08T18:55:43.597Z"
   }
 ]
