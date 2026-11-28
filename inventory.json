@@ -55,10 +55,10 @@
     "condition": "Good",
     "dealerCode": "65CH",
     "postedBy": "",
-    "isNew": true,
+    "isNew": false,
     "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
+    "isSold": true,
+    "inCarousel": false,
     "images": [
       "images/products/000007/wood_box_1.jpg",
       "images/products/000007/wood_box_2.jpg"
