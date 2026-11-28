@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000008/</loc>
+    <lastmod>2026-04-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000008/robin_harker_framed_abstract_painting_1.jpg</image:loc>
+      <image:title>Robin Harker Framed Abstract Painting</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000010/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>weekly</changefreq>
@@ -22,26 +32,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://harker760.com/item/000009/</loc>
-    <lastmod>2026-04-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000009/terracotta_hanging_lantern_1.jpg</image:loc>
-      <image:title>Terracotta Hanging Lantern</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://harker760.com/item/000008/</loc>
-    <lastmod>2026-04-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000008/robin_harker_framed_abstract_painting_1.jpg</image:loc>
-      <image:title>Robin Harker Framed Abstract Painting</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://harker760.com/item/000007/</loc>
     <lastmod>2026-04-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -53,6 +43,16 @@
     <image:image>
       <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000007/wood_box_2.jpg</image:loc>
       <image:title>Wood Box</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://harker760.com/item/000009/</loc>
+    <lastmod>2026-04-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000009/terracotta_hanging_lantern_1.jpg</image:loc>
+      <image:title>Terracotta Hanging Lantern</image:title>
     </image:image>
   </url>
   <url>
