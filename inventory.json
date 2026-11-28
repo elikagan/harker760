@@ -193,10 +193,10 @@
     "condition": "",
     "dealerCode": "65CH",
     "postedBy": "",
-    "isNew": true,
+    "isNew": false,
     "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
+    "isSold": true,
+    "inCarousel": false,
     "images": [
       "images/products/000002/studio_ceramic_1.jpg",
       "images/products/000002/studio_ceramic_2.jpg",
