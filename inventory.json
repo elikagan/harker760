@@ -1,27 +1,5 @@
 [
   {
-    "id": "000016",
-    "title": "Mid-Century Wood Side Table",
-    "description": "Dark brown wood side table with a white laminate top and slatted lower shelf, Mid-Century style.",
-    "price": 375,
-    "size": "",
-    "category": "furniture",
-    "maker": "",
-    "condition": "",
-    "dealerCode": "",
-    "postedBy": "",
-    "isNew": true,
-    "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
-    "images": [
-      "images/products/000016/mid_century_wood_side_table_1.jpg"
-    ],
-    "heroImage": "images/products/000016/mid_century_wood_side_table_1.jpg",
-    "order": 0,
-    "createdAt": "2026-11-29T15:12:48.346Z"
-  },
-  {
     "id": "000015",
     "title": "90’s Articulated Zelig Desk Lamp by Walter Monici for Lumina",
     "description": "Dark metal articulated desk lamp with conical base.",
