@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000034/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000034/coco_bolo_wood_lidded_box_1.jpg</image:loc>
+      <image:title>Coco bolo Wood Lidded Box</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000033/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
