@@ -166,10 +166,10 @@
     "condition": "",
     "dealerCode": "65CH",
     "postedBy": "",
-    "isNew": true,
+    "isNew": false,
     "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
+    "isSold": true,
+    "inCarousel": false,
     "images": [
       "images/products/000006/brutalist_ceramic_sleeve_1.jpg",
       "images/products/000006/brutalist_ceramic_sleeve_2.jpg"
