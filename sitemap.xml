@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000027/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000027/segmented_wood_vase_1.jpg</image:loc>
+      <image:title>Segmented Wood Vase</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000026/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
