@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000014/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000014/pair_white_upholstered_accent_chairs_1.jpg</image:loc>
+      <image:title>Pair White Upholstered Accent Chairs</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000013/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
