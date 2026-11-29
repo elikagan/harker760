@@ -1,27 +1,5 @@
 [
   {
-    "id": "000013",
-    "title": "Robin Harker painting",
-    "description": "4’ x 4’ color field painting oil on canvas",
-    "price": 4750,
-    "size": "4’ x 4’",
-    "category": "wall-art",
-    "maker": "Robin Harker",
-    "condition": "",
-    "dealerCode": "75CH",
-    "postedBy": "",
-    "isNew": true,
-    "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
-    "images": [
-      "images/products/000013/robin_harker_painting_1.jpg"
-    ],
-    "heroImage": "images/products/000013/robin_harker_painting_1.jpg",
-    "order": 0,
-    "createdAt": "2026-11-28T22:29:03.674Z"
-  },
-  {
     "id": "000012",
     "title": "Robin Harker Painting oil on canvas",
     "description": "Contemporary abstract colorfield painting on canvas with a wood frame.",
