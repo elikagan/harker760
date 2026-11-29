@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000020/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000020/1970_s_rustic_glazed_ceramic_cup_1.jpg</image:loc>
+      <image:title>1970’s Rustic Glazed Ceramic Cup</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000019/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
