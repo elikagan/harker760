@@ -8,6 +8,16 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://harker760.com/item/000017/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://raw.githubusercontent.com/elikagan/harker760/main/images/products/000017/post_modern_coffee_table_1.jpg</image:loc>
+      <image:title>Post Modern Coffee Table</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://harker760.com/item/000016/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
