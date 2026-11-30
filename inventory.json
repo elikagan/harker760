@@ -308,28 +308,6 @@
     "createdAt": "2026-11-29T21:40:58.092Z"
   },
   {
-    "id": "000020",
-    "title": "1970’s Rustic Glazed Ceramic Cup",
-    "description": "Small rustic green-grey ceramic cup with earthy, textured glaze.",
-    "price": 160,
-    "size": "3 1/2” H",
-    "category": "ceramic",
-    "maker": "",
-    "condition": "Good",
-    "dealerCode": "65CH",
-    "postedBy": "",
-    "isNew": true,
-    "isHold": false,
-    "isSold": false,
-    "inCarousel": true,
-    "images": [
-      "images/products/000020/1970_s_rustic_glazed_ceramic_cup_1.jpg"
-    ],
-    "heroImage": "images/products/000020/1970_s_rustic_glazed_ceramic_cup_1.jpg",
-    "order": 14,
-    "createdAt": "2026-11-29T20:36:04.088Z"
-  },
-  {
     "id": "000019",
     "title": "Pair Lime Green Cabinets",
     "description": "Pair of lime green lacquered wood Chinoiserie style cabinets with brass hardware.",
